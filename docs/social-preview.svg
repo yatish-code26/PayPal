@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="FreightGuard — Freight Invoice Audit and PayPal Settlement">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080A" />
+      <stop offset="55%" stop-color="#0D0F14" />
+      <stop offset="100%" stop-color="#111625" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1278" height="638" rx="23" fill="none" stroke="#1E293B" />
+  <rect x="96" y="170" width="84" height="6" rx="3" fill="url(#accent)" />
+  <text x="96" y="255" fill="#F4F5F7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5">
+    FreightGuard
+  </text>
+  <text x="96" y="315" fill="#A1A8B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400">
+    Freight Invoice Audit, Evidence Intelligence &amp; PayPal Settlement
+  </text>
+  <text x="96" y="370" fill="#22D3EE" font-family="'JetBrains Mono', Consolas, monospace" font-size="20">
+    BM25 Contract Ranking · Exact-Cents Policy Engine · SHA-256 Audit Log
+  </text>
+  <g transform="translate(96, 445)">
+    <rect x="0" y="0" width="126" height="40" rx="8" fill="#13161E" stroke="#1E293B" />
+    <text x="63" y="26" text-anchor="middle" fill="#F4F5F7" font-family="'JetBrains Mono', Consolas, monospace" font-size="16">Python 3</text>
+    <rect x="142" y="0" width="126" height="40" rx="8" fill="#13161E" stroke="#1E293B" />
+    <text x="205" y="26" text-anchor="middle" fill="#F4F5F7" font-family="'JetBrains Mono', Consolas, monospace" font-size="16">FastAPI</text>
+    <rect x="284" y="0" width="176" height="40" rx="8" fill="#13161E" stroke="#1E293B" />
+    <text x="372" y="26" text-anchor="middle" fill="#F4F5F7" font-family="'JetBrains Mono', Consolas, monospace" font-size="16">PayPal Payouts</text>
+    <rect x="476" y="0" width="126" height="40" rx="8" fill="#13161E" stroke="#1E293B" />
+    <text x="539" y="26" text-anchor="middle" fill="#F4F5F7" font-family="'JetBrains Mono', Consolas, monospace" font-size="16">SQLite</text>
+    <rect x="618" y="0" width="126" height="40" rx="8" fill="#13161E" stroke="#1E293B" />
+    <text x="681" y="26" text-anchor="middle" fill="#F4F5F7" font-family="'JetBrains Mono', Consolas, monospace" font-size="16">pytest</text>
+  </g>
+</svg>
